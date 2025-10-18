@@ -1,0 +1,7 @@
+{
+  "name": "Figures",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react"
+}

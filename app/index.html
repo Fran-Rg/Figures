@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta
+    name="viewport"
+    content="viewport-fit=cover, width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="/favicon.ico" />
+    <title>Figures</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script src="https://cdn.jsdelivr.net/npm/ggwave@0.4.0/ggwave.min.js"></script>
+    <script type="module" src="/src/main.tsx"></script>
+    <script src="nosleep.min.js"></script>
+    <script>
+      if (/mobile/i.test(navigator.userAgent) && !location.hash) {
+        window.scrollTo(0, 1);
+      }
+      var noSleep = new NoSleep();
+  
+      function enableNoSleep() {
+        console.log("No sleep enabled!");
+        noSleep.enable();
+      }
+    </script>
+  
+  </body>
+</html>

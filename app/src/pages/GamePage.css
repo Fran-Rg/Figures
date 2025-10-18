@@ -1,0 +1,168 @@
+/* GamePage.css */
+/* Base styles */
+.section-title {
+  display: block;
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: var(--ion-color-primary);
+}
+
+/* Compact layout */
+.compact-header ion-toolbar {
+  --min-height: 44px;
+  padding: 0 10px;
+}
+
+.compact-content {
+  --padding-top: 8px;
+  --padding-bottom: 8px;
+  --padding-start: 10px;
+  --padding-end: 10px;
+}
+
+.compact-card {
+  margin: 5px 0;
+  --padding-top: 8px;
+  --padding-bottom: 8px;
+  --padding-start: 10px;
+  --padding-end: 10px;
+}
+
+.compact-card-content {
+  padding: 8px 5px;
+}
+
+.max-warning-container {
+  min-height: 20px;
+  margin-bottom: 5px;
+}
+
+.max-warning {
+  display: block;
+  text-align: center;
+  font-size: 0.8rem;
+  font-weight: 500;
+  margin: 0;
+  padding: 0;
+}
+
+.dice-button {
+  --border-radius: 6px;
+  --padding-top: 8px;
+  --padding-bottom: 8px;
+  height: 45px;
+  margin: 2px 0;
+  font-size: 1rem;
+}
+
+.compact-button {
+  --padding-top: 6px;
+  --padding-bottom: 6px;
+  height: 40px;
+  margin: 1px 0;
+  font-size: 0.9rem;
+}
+
+/* Dice display grid */
+.dice-display-container {
+  margin: 8px 0;
+}
+
+.dice-grid {
+  --ion-grid-padding: 0;
+  --ion-grid-column-padding: 2px;
+}
+
+.dice-square {
+  --border-radius: 4px;
+  width: 100%;
+  height: 40px;
+  --box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+  font-size: 1rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.empty-dice-slot {
+  width: 100%;
+  height: 40px;
+  visibility: hidden;
+}
+
+/* Bonus grid */
+.bonus-grid {
+  --ion-grid-padding: 0;
+  --ion-grid-column-padding: 4px;
+  margin: 8px 0;
+}
+
+.bonus-button {
+  --padding-top: 5px;
+  --padding-bottom: 5px;
+  height: 36px;
+  font-size: 0.9rem;
+}
+
+.bonus-value-display {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  font-size: 1.2rem;
+  font-weight: bold;
+  border: 1px solid var(--ion-color-medium);
+  border-radius: 4px;
+  background-color: var(--ion-color-light);
+}
+
+/* Footer */
+.footer-grid {
+  padding: 0 10px;
+}
+
+.sum-label {
+  display: block;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--ion-color-primary);
+  text-align: center;
+}
+
+.sum-detail {
+  font-size: 0.9rem;
+  font-weight: normal;
+  color: var(--ion-color-medium);
+}
+
+.clear-button {
+  --border-radius: 6px;
+  --padding-top: 6px;
+  --padding-bottom: 6px;
+  --padding-start: 10px;
+  --padding-end: 10px;
+  height: 36px;
+  font-size: 0.9rem;
+}
+
+.compact-footer ion-toolbar {
+  --min-height: 56px;
+  padding: 0 10px;
+}
+
+/* Responsive adjustments */
+@media (min-width: 500px) {
+  .dice-button, .compact-button {
+    height: 50px;
+  }
+
+  .dice-square {
+    height: 45px;
+    font-size: 1.1rem;
+  }
+
+  .sum-value {
+    font-size: 1.8rem;
+  }
+}
